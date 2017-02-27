@@ -3,5 +3,6 @@ Breif introduction of the testbed
 
 * [Configuration and Installation](https://github.com/lightertu/NetsecIoT/wiki/Configuration-and-Installation)
     - [Create a generic Raspbian image with 6LoWPAN support](https://github.com/RIOT-Makers/wpan-raspbian/wiki/Create-a-generic-Raspbian-image-with-6LoWPAN-support)
+    - [Spice up Raspberry Pi for The Testbed](https://github.com/lightertu/NetsecIoT/wiki/Spice-up-Raspbian-for-the-IoT)
 * [Hardware Requirements](https://github.com/lightertu/NetsecIoT/wiki/Hardware-Requirements)
 
