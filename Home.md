@@ -7,13 +7,11 @@ Breif introduction of the testbed
     - [Setting Up RIOT OS Environment on Ubuntu](https://github.com/lightertu/NetsecIoT/tree/master/setups/AtmelSAMR21-RIOT-Ubuntu)
     - [Compile and Flash RIOT Application](https://github.com/lightertu/NetsecIoT/tree/master/setups/Compile-Flash-RIOT)
 
-
 * Project Dependencies
     - [Display Node](https://github.com/lightertu/NetsecIoT/tree/master/display-node)
     - [Gateway Node](https://github.com/lightertu/NetsecIoT/tree/master/gateway-node)
     - [RIOT Node](https://github.com/lightertu/NetsecIoT/tree/master/riot-node)
     - [Raspberry Node](https://github.com/lightertu/NetsecIoT/tree/master/rpi-node)
-
 
 * [Hardware Requirements](https://github.com/lightertu/NetsecIoT/wiki/Hardware-Requirements)
 
